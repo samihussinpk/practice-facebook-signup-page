@@ -1,0 +1,169 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #f1f1f1;
+}
+.fb-heading{
+    display: flex;
+    justify-content: center;
+    font-size: 3rem;
+    font-family: sans-serif;
+    color: rgb(62, 62, 255);
+}
+.create-account-heading{
+    padding: 1rem 0;
+    font-family:Arial, Helvetica, sans-serif ;
+}
+.quick-para{
+    color: rgb(82, 81, 81);
+    font-family:Arial, Helvetica, sans-serif ;
+    margin-bottom: 1rem;
+}
+
+.form-container{
+   background-color: #bfbbbb;
+   width: 32%;
+   height: auto;
+   margin: 0 auto;
+   text-align: center;
+   border-radius: 0.4rem;
+   background-color: #fff;
+   box-shadow: 1px 1px 10px rgb(148, 148, 148);
+}
+.name-container input{
+    margin: 1rem 0.3rem 0.8rem 0.3rem;
+    padding: 0.5rem;
+    width: 45%;
+    border-radius: 0.2rem;
+    border:1px solid rgb(185, 185, 185);
+}
+
+.dateob-para{
+    position: relative;
+    right: 9.8rem;
+    color: rgb(82, 81, 81);
+    font-size: 0.85rem;
+
+
+}
+.date0b-input-field{
+    width:29%;
+    margin: 1rem 0.3rem 0.8rem 0.3rem;
+    padding: 0.5rem;
+    border-radius: 0.2rem;
+    border:1px solid rgb(185, 185, 185);
+
+}
+.gender-para{
+     position: relative;
+    right: 10.8rem;
+    color: rgb(82, 81, 81);
+    font-size: 0.85rem;
+}
+.gender-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.gender-inputs{
+    border: 1px solid black;
+    width: 29%;
+    padding: 0.5rem;
+    margin: 1rem 0.59rem 0.8rem 0.3rem;
+    display: flex;
+    justify-content: space-between;
+     border-radius: 0.2rem;
+    border:1px solid rgb(185, 185, 185);
+
+}
+.mobile-password-container{
+    display: flex;
+    flex-direction: column;
+    gap:0.8rem;
+    
+}
+.mobile-password-container input{
+    width: 93.7%;
+    justify-content: center;
+    margin: 0 auto;
+    border-radius: 0.2rem;
+    border:1px solid rgb(185, 185, 185);
+    padding: 0.5rem;
+
+}
+.terms-conditons-paras{
+   color: rgb(82, 81, 81);
+   font-size: 0.8rem;
+   text-align: left;
+   padding: 1rem 1rem 0 0.8rem;
+
+}
+.terms-conditons-paras a{
+    color: blue;
+}
+.sign-up-btn{
+    background-color: rgb(20, 212, 20);
+    padding: 0.4rem;
+    width: 30%;
+    margin: 0.5rem 0 1rem 0;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+}
+.sign-up-btn:hover{
+        background-color: rgb(40, 221, 40);
+
+}
+/* .......................Responsive Design..................  */
+
+@media (max-width:992px) {
+    .fb-heading{
+        font-size: 1.9rem;
+        padding: 0.5rem;
+    }
+    .create-account-heading{
+        font-size: 1.1rem;
+    }
+    .form-container{
+        width: 70%;
+        height: auto;
+    }
+    .name-container{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .name-container input{
+        width: 90%;
+    }
+    .responsive-dataob{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        
+    }
+    .dateob-para{
+        position: relative;
+        left: 0%;
+    }
+    .gender-para{
+        position: relative;
+        left: 0%;   
+    }
+    .gender-container{
+        font-size: 12px;
+        display: flex;
+        justify-content: space-around;
+        flex-direction: row;
+    }
+    .gender-inputs{
+        display: flex;
+        flex-direction: row;
+        gap: 0.5rem;
+    }
+}
